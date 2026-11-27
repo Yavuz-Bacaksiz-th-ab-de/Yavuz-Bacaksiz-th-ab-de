@@ -1,5 +1,9 @@
-## Hi there 👋
+## Hallo 👋
 
+- Yavuz Bacaksiz
+- Student der Medizinischen Informatik
+- TH Aschaffenburg
+- Hier teile ich meine Projekte aus dem Studium
 <!--
 **Yavuz-Bacaksiz-th-ab-de/Yavuz-Bacaksiz-th-ab-de** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
